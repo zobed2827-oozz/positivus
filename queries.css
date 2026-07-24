@@ -1,0 +1,227 @@
+/*TABLET  (max-width: 1024px)*/
+@media (max-width: 64rem) {
+    .navbar,
+    .hero-container,
+    .services,
+    .cta-banner {
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+
+    .text-container h1 {
+        font-size: 4.4rem;
+        line-height: 5rem;
+    }
+
+    .cta-banner {
+        max-width: 90%;
+    }
+}
+
+/* Mobile(max-width: 49rem, ~720px real px)*/
+@media (max-width: 49rem) {
+
+    /* Navbar / hamburger */
+    .navbar {
+        padding: 1.5rem 2rem;
+        flex-wrap: wrap;
+    }
+
+    .hamburger-icon {
+        display: flex;
+    }
+
+    .navbar ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #fff;
+        padding: 2rem;
+        gap: 1.5rem;
+        border-top: 1px solid #eee;
+    }
+
+    .menu-toggle:checked ~ ul {
+        display: flex;
+    }
+
+    .navbar ul .btn-quote {
+        margin-top: 1rem;
+    }
+
+    /* Hero */
+    .hero-container {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2.5rem 2rem;
+        text-align: center;
+    }
+
+    .text-container {
+        max-width: 100%;
+    }
+
+    .text-container h1 {
+        font-size: 3.2rem;
+        line-height: 3.8rem;
+    }
+
+    .text-container p {
+        font-size: 1.4rem;
+        max-width: 100%;
+    }
+
+    .img-container {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    /* Company logos */
+    .company-logo {
+        width: 100%;
+        min-width: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        justify-items: center;
+    }
+
+    /* Services */
+    .services {
+        padding: 3rem 2rem;
+    }
+
+    .services-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .services-header p {
+        font-size: 1.4rem;
+        line-height: 2rem;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CTA banner */
+    .cta-banner {
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 2rem;
+        margin: 3rem 2rem;
+        max-width: none;
+    }
+
+    .cta-text {
+        max-width: 100%;
+    }
+
+    .cta-graphic {
+        width: 16rem;
+        height: auto;
+        display: none;
+    }
+}
+/* ============================
+   TABLET  (max-width: 64rem / ~1024px)
+   ============================ */
+@media (max-width: 64rem) {
+    .case-studies,
+    .process {
+        padding: 3rem 4rem;
+    }
+
+    .case-studies-card {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 3rem;
+    }
+
+    .case-item {
+        border-left: none;
+        border-top: 1px solid #43454A;
+        padding: 2rem 0 0;
+    }
+
+    .case-item:first-child {
+        border-top: none;
+        padding-top: 0;
+    }
+
+    .step-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* ============================
+   MOBILE  (max-width: 45rem / ~720px)
+   ============================ */
+@media (max-width: 45rem) {
+
+    /* --- Case Studies --- */
+    .case-studies {
+        padding: 2.5rem 2rem;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+        text-align: left;
+    }
+
+    .case-studies-card {
+        padding: 2rem;
+        border-radius: 1.5rem;
+    }
+
+    .case-item p {
+        font-size: 1.3rem;
+        line-height: 1.9rem;
+    }
+
+    /* --- Process / Accordion --- */
+    .process {
+        padding: 2.5rem 2rem;
+    }
+
+    .accordion-header {
+        padding: 1.8rem 1.8rem;
+        gap: 1.2rem;
+    }
+
+    .step-number {
+        font-size: 2.2rem;
+    }
+
+    .step-title {
+        font-size: 1.5rem;
+        line-height: 1.9rem;
+    }
+
+    .accordion-icon {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .accordion-body {
+        padding: 0 1.8rem;
+    }
+
+    .accordion-toggle:checked ~ .accordion-body {
+        padding: 0 1.8rem;
+    }
+
+    .accordion-body p {
+        font-size: 1.3rem;
+        line-height: 1.8rem;
+    }
+}
